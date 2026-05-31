@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link   rel="icon" hrel="https://chucmung16tlinh.org">
+<title>Chúc Mừng Ngày 1/6</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3,#ffb199);
+    font-family:Arial, sans-serif;
+}
+
+.card{
+    width:80%;
+    max-width:700px;
+    text-align:center;
+    padding:40px;
+    background:rgba(255,255,255,0.2);
+    backdrop-filter:blur(10px);
+    border-radius:20px;
+    color:white;
+    box-shadow:0 0 25px rgba(0,0,0,0.2);
+    animation:fadeIn 2s;
+}
+
+h1{
+    font-size:3em;
+    margin-bottom:20px;
+}
+
+p{
+    font-size:1.4em;
+    line-height:1.8;
+}
+
+.heart{
+    position:absolute;
+    color:red;
+    animation:float 8s linear infinite;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(100vh);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-100px);
+        opacity:0;
+    }
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:scale(0.8);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>🎈 Happy 1/6 🎈</h1>
+
+    <p>
+        Gửi đến người bạn tuyệt vời của mình ❤️<br><br>
+
+        Chúc bạn có một ngày Quốc tế Thiếu nhi
+        thật vui vẻ và tràn ngập tiếng cười.<br><br>
+
+        Mong rằng mọi điều tốt đẹp,
+        may mắn và hạnh phúc sẽ luôn đồng hành cùng bạn.<br><br>
+
+        🌟 Chúc bạn mãi luôn đáng yêu như hôm nay! 🌟
+    </p>
+</div>
+
+<script>
+function createHeart(){
+    const heart=document.createElement("div");
+    heart.className="heart";
+    heart.innerHTML="❤️";
+
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.fontSize=(Math.random()*20+15)+"px";
+    heart.style.animationDuration=(Math.random()*4+4)+"s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },8000);
+}
+
+setInterval(createHeart,300);
+</script>
+
+</body>
+</html>
